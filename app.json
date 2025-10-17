@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "WheatherApp",
-    "slug": "WheatherApp",
+    "name": "laloi_ketelove_dev7",
+    "slug": "laloi_ketelove_dev7",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/purple.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/purple.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,7 +17,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/purple.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
